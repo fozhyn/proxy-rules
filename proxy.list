@@ -1,0 +1,20 @@
+# Meta and other general proxy services
+DOMAIN-SUFFIX,fb.me
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,twimg.com
+DOMAIN-SUFFIX,oculuscdn.com
+DOMAIN-SUFFIX,oculus.com
+DOMAIN-SUFFIX,instagram.com
+DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,whatsapp.com
+DOMAIN-KEYWORD,twitter
+DOMAIN-KEYWORD,dropbox
+DOMAIN-KEYWORD,blogspot
+DOMAIN-KEYWORD,whatsapp
+DOMAIN-KEYWORD,adobe
+DOMAIN-SUFFIX,android.com
+DOMAIN-SUFFIX,githubusercontent.com
+DOMAIN-SUFFIX,letsencrypt.org
+DOMAIN-SUFFIX,paypal.com
+DOMAIN-SUFFIX,v2ex.com
+DOMAIN-SUFFIX,1password.com
