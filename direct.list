@@ -1,5 +1,6 @@
 # Tencent: WeChat, QQ, CDN, and cloud storage
 USER-AGENT,MicroMessenger Client
+USER-AGENT,WeChat*
 DOMAIN-SUFFIX,qq.com
 DOMAIN-SUFFIX,cdn-go.cn
 DOMAIN-SUFFIX,qpic.cn
@@ -12,6 +13,7 @@ DOMAIN-SUFFIX,ele.me
 DOMAIN-SUFFIX,elemecdn.com
 
 # Alibaba Group: marketplace, payments, and cloud services
+USER-AGENT,Youku*
 DOMAIN-KEYWORD,alipay
 DOMAIN-KEYWORD,taobao
 DOMAIN-KEYWORD,alicdn
@@ -31,6 +33,7 @@ DOMAIN-SUFFIX,maoyan.com
 
 
 # Apple: system, media, and iCloud services
+USER-AGENT,com.apple.appstored*
 DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,mzstatic.com
 DOMAIN-SUFFIX,aaplimg.com
@@ -42,9 +45,32 @@ DOMAIN-SUFFIX,itunes.com
 DOMAIN-SUFFIX,me.com
 
 # ByteDance: Douyin and shared infrastructure
+USER-AGENT,aweme*
+USER-AGENT,Douyin*
+USER-AGENT,com.ss.android.ugc.aweme*
 DOMAIN-SUFFIX,snssdk.com
 DOMAIN-SUFFIX,amemv.com
 DOMAIN-SUFFIX,douyin.com
+DOMAIN-SUFFIX,douyinvod.com
+DOMAIN-SUFFIX,douyinpic.com
+DOMAIN-SUFFIX,douyincdn.com
+DOMAIN-SUFFIX,bytednsdoc.com
+DOMAIN-SUFFIX,byteeffecttos.com
+DOMAIN-SUFFIX,douyinstatic.com
+DOMAIN-SUFFIX,zijieapi.com
+DOMAIN-SUFFIX,ecombdimg.com
+DOMAIN-SUFFIX,qishui.com
+DOMAIN-SUFFIX,bytehwm.com
+
+# iQIYI: video application
+USER-AGENT,QYPlayer*
+USER-AGENT,iQIYI*
+USER-AGENT,QYClient*
+
+# Mango TV: video application
+USER-AGENT,MangoTV*
+USER-AGENT,MGTV*
+USER-AGENT,ImgoTV*
 
 # Baidu: service domains
 DOMAIN-KEYWORD,baidu
