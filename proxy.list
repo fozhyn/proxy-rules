@@ -1,20 +1,33 @@
-# Meta and other general proxy services
+# Meta: Facebook, Instagram, WhatsApp, Oculus
 DOMAIN-SUFFIX,fb.me
 DOMAIN-SUFFIX,fbcdn.net
-DOMAIN-SUFFIX,twimg.com
 DOMAIN-SUFFIX,oculuscdn.com
 DOMAIN-SUFFIX,oculus.com
 DOMAIN-SUFFIX,instagram.com
 DOMAIN-SUFFIX,facebook.com
 DOMAIN-SUFFIX,whatsapp.com
-DOMAIN-KEYWORD,twitter
-DOMAIN-KEYWORD,dropbox
-DOMAIN-KEYWORD,blogspot
 DOMAIN-KEYWORD,whatsapp
+
+# X (formerly Twitter)
+DOMAIN-SUFFIX,twimg.com
+DOMAIN-KEYWORD,twitter
+
+# Dropbox
+DOMAIN-KEYWORD,dropbox
+
+# Adobe
 DOMAIN-KEYWORD,adobe
-DOMAIN-SUFFIX,android.com
+
+# GitHub developer services
+DOMAIN-SUFFIX,github.com
 DOMAIN-SUFFIX,githubusercontent.com
+
+# Security and password management
 DOMAIN-SUFFIX,letsencrypt.org
-DOMAIN-SUFFIX,paypal.com
-DOMAIN-SUFFIX,v2ex.com
 DOMAIN-SUFFIX,1password.com
+
+# PayPal
+DOMAIN-SUFFIX,paypal.com
+
+# V2EX community
+DOMAIN-SUFFIX,v2ex.com

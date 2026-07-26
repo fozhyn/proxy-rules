@@ -1,30 +1,36 @@
+# Tencent: WeChat, QQ, CDN, and cloud storage
 USER-AGENT,MicroMessenger Client
-USER-AGENT,WeChat*
-USER-AGENT,com.apple.appstored*
-USER-AGENT,aweme*
-USER-AGENT,Douyin*
-USER-AGENT,com.ss.android.ugc.aweme*
-USER-AGENT,QYPlayer*
-USER-AGENT,iQIYI*
-USER-AGENT,QYClient*
-USER-AGENT,Youku*
-USER-AGENT,MangoTV*
-USER-AGENT,MGTV*
-USER-AGENT,ImgoTV*
-
 DOMAIN-SUFFIX,qq.com
 DOMAIN-SUFFIX,cdn-go.cn
 DOMAIN-SUFFIX,qpic.cn
 DOMAIN-SUFFIX,gtimg.com
 DOMAIN-SUFFIX,tencentcos.cn
+
+# Alibaba Group: AutoNavi and Ele.me
 DOMAIN-SUFFIX,autonavi.com
 DOMAIN-SUFFIX,ele.me
 DOMAIN-SUFFIX,elemecdn.com
+
+# Alibaba Group: marketplace, payments, and cloud services
+DOMAIN-KEYWORD,alipay
+DOMAIN-KEYWORD,taobao
+DOMAIN-KEYWORD,alicdn
+DOMAIN-KEYWORD,aliyun
+DOMAIN-KEYWORD,.tmall.
+
+# JD.com: retail and static assets
 DOMAIN-SUFFIX,jd.com
 DOMAIN-SUFFIX,360buyimg.com
 DOMAIN-SUFFIX,jddebug.com
+
+# Meituan: local services
 DOMAIN-SUFFIX,meituan.com
 DOMAIN-SUFFIX,meituan.net
+DOMAIN-SUFFIX,dianping.com
+DOMAIN-SUFFIX,maoyan.com
+
+
+# Apple: system, media, and iCloud services
 DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,mzstatic.com
 DOMAIN-SUFFIX,aaplimg.com
@@ -35,10 +41,13 @@ DOMAIN-SUFFIX,icloud.com.cn
 DOMAIN-SUFFIX,itunes.com
 DOMAIN-SUFFIX,me.com
 
-# Domestic platforms with variable service domains
-DOMAIN-KEYWORD,alipay
-DOMAIN-KEYWORD,taobao
-DOMAIN-KEYWORD,alicdn
-DOMAIN-KEYWORD,aliyun
-DOMAIN-KEYWORD,.tmall.
+# ByteDance: Douyin and shared infrastructure
+DOMAIN-SUFFIX,snssnk.com
+DOMAIN-SUFFIX,amemv.com
+DOMAIN-SUFFIX,douyin.com
+
+# Baidu: service domains
 DOMAIN-KEYWORD,baidu
+
+# MobTech
+DOMAIN-SUFFIX,zztfly.com
