@@ -6,6 +6,8 @@ DOMAIN-SUFFIX,cdn-go.cn
 DOMAIN-SUFFIX,qpic.cn
 DOMAIN-SUFFIX,gtimg.com
 DOMAIN-SUFFIX,tencentcos.cn
+DOMAIN-SUFFIX,tcdnos.com
+DOMAIN-SUFFIX,tfogc.com
 
 # Alibaba Group: AutoNavi and Ele.me
 DOMAIN-SUFFIX,autonavi.com
