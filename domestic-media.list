@@ -1,0 +1,96 @@
+# Tencent Video (腾讯视频)
+USER-AGENT,TencentVideo*
+USER-AGENT,qqlive4iphone*
+USER-AGENT,live4iphone*
+DOMAIN-SUFFIX,v.qq.com
+DOMAIN-SUFFIX,video.qq.com
+DOMAIN-SUFFIX,qqlive.qq.com
+DOMAIN-SUFFIX,vd.l.qq.com
+DOMAIN-SUFFIX,qqvideo.gtimg.com
+DOMAIN-SUFFIX,vm.gtimg.cn
+
+# Tencent Sports (腾讯体育)
+USER-AGENT,TencentSports*
+USER-AGENT,QQSports*
+DOMAIN-SUFFIX,sports.qq.com
+DOMAIN-SUFFIX,live.qq.com
+DOMAIN-SUFFIX,livep.l.qq.com
+DOMAIN-SUFFIX,zb.s.qq.com
+DOMAIN-SUFFIX,sports.gtimg.com
+
+# QQ Music (QQ音乐)
+USER-AGENT,QQMusic*
+USER-AGENT,QQ%E9%9F%B3%E4%B9%90*
+DOMAIN-SUFFIX,y.qq.com
+DOMAIN-SUFFIX,music.qq.com
+DOMAIN-SUFFIX,qqmusic.qq.com
+DOMAIN-SUFFIX,music.tc.qq.com
+DOMAIN-SUFFIX,aqqmusic.tc.qq.com
+DOMAIN-SUFFIX,y.gtimg.cn
+DOMAIN-SUFFIX,tencentmusic.com
+
+# iQIYI (爱奇艺)
+USER-AGENT,QYPlayer*
+USER-AGENT,iQIYI*
+USER-AGENT,iQiYi*
+USER-AGENT,QYClient*
+USER-AGENT,QIYI*
+USER-AGENT,PPStream*
+DOMAIN-SUFFIX,iqiyi.com
+DOMAIN-SUFFIX,iqiyipic.com
+DOMAIN-SUFFIX,qiyi.com
+DOMAIN-SUFFIX,qy.net
+DOMAIN-SUFFIX,71.am
+DOMAIN-SUFFIX,pps.tv
+DOMAIN-SUFFIX,ppsimg.com
+DOMAIN-SUFFIX,gitv.tv
+
+# Youku (优酷)
+USER-AGENT,Youku*
+USER-AGENT,优酷*
+DOMAIN-SUFFIX,youku.com
+DOMAIN-SUFFIX,ykimg.com
+DOMAIN-SUFFIX,soku.com
+DOMAIN-SUFFIX,cibntv.net
+DOMAIN-SUFFIX,tudou.com
+
+# Mango TV (芒果TV)
+USER-AGENT,MangoTV*
+USER-AGENT,MGTV*
+USER-AGENT,ImgoTV*
+DOMAIN-SUFFIX,mgtv.com
+DOMAIN-SUFFIX,imgo.tv
+DOMAIN-SUFFIX,hitv.com
+DOMAIN-SUFFIX,hunantv.com
+
+# Bilibili (哔哩哔哩)
+USER-AGENT,Bilibili*
+USER-AGENT,bili-universal*
+DOMAIN-SUFFIX,bilibili.com
+DOMAIN-SUFFIX,bilivideo.com
+DOMAIN-SUFFIX,bilivideo.cn
+DOMAIN-SUFFIX,biliapi.com
+DOMAIN-SUFFIX,biliapi.net
+DOMAIN-SUFFIX,hdslb.com
+DOMAIN-SUFFIX,acgvideo.com
+DOMAIN-SUFFIX,b23.tv
+
+# CCTV / Yangshipin (央视 / 央视频)
+DOMAIN-SUFFIX,cctv.com
+DOMAIN-SUFFIX,cctvpic.com
+DOMAIN-SUFFIX,cntv.cn
+DOMAIN-SUFFIX,yangshipin.cn
+
+# Migu Video (咪咕视频)
+DOMAIN-SUFFIX,miguvideo.com
+DOMAIN-SUFFIX,migu.cn
+DOMAIN-SUFFIX,cmvideo.cn
+
+# Sohu Video (搜狐视频)
+DOMAIN-SUFFIX,tv.sohu.com
+DOMAIN-SUFFIX,vrs.sohu.com
+DOMAIN-SUFFIX,vod.itc.cn
+
+# Xigua Video (西瓜视频)
+DOMAIN-SUFFIX,ixigua.com
+DOMAIN-SUFFIX,ixiguavideo.com

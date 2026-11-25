@@ -15,7 +15,6 @@ DOMAIN-SUFFIX,ele.me
 DOMAIN-SUFFIX,elemecdn.com
 
 # Alibaba Group: marketplace, payments, and cloud services
-USER-AGENT,Youku*
 DOMAIN-KEYWORD,alipay
 DOMAIN-KEYWORD,taobao
 DOMAIN-KEYWORD,alicdn
@@ -63,16 +62,6 @@ DOMAIN-SUFFIX,zijieapi.com
 DOMAIN-SUFFIX,ecombdimg.com
 DOMAIN-SUFFIX,qishui.com
 DOMAIN-SUFFIX,bytehwm.com
-
-# iQIYI: video application
-USER-AGENT,QYPlayer*
-USER-AGENT,iQIYI*
-USER-AGENT,QYClient*
-
-# Mango TV: video application
-USER-AGENT,MangoTV*
-USER-AGENT,MGTV*
-USER-AGENT,ImgoTV*
 
 # Baidu: service domains
 DOMAIN-KEYWORD,baidu
