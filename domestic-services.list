@@ -21,10 +21,29 @@ DOMAIN-KEYWORD,alicdn
 DOMAIN-KEYWORD,aliyun
 DOMAIN-KEYWORD,.tmall.
 
-# JD.com: retail and static assets
+# JD.com: retail, logistics, payments, cloud, and static assets
 DOMAIN-SUFFIX,jd.com
+DOMAIN-SUFFIX,jd.hk
+DOMAIN-SUFFIX,360buy.com
 DOMAIN-SUFFIX,360buyimg.com
 DOMAIN-SUFFIX,jddebug.com
+DOMAIN-SUFFIX,jcloudcs.com
+DOMAIN-SUFFIX,jdcloud.com
+DOMAIN-SUFFIX,jdcloud-oss.com
+DOMAIN-SUFFIX,jdl.com
+DOMAIN-SUFFIX,jdwl.com
+DOMAIN-SUFFIX,jdpay.com
+DOMAIN-SUFFIX,jingxi.com
+DOMAIN-SUFFIX,yiyaojd.com
+
+# Pinduoduo: retail, API, and static assets
+DOMAIN-SUFFIX,pinduoduo.com
+DOMAIN-SUFFIX,pinduoduo.net
+DOMAIN-SUFFIX,yangkeduo.com
+DOMAIN-SUFFIX,pddpic.com
+DOMAIN-SUFFIX,pddcdn.com
+DOMAIN-SUFFIX,pddugc.com
+DOMAIN-SUFFIX,pddstatic.com
 
 # Meituan: local services
 DOMAIN-SUFFIX,meituan.com
@@ -68,3 +87,6 @@ DOMAIN-KEYWORD,baidu
 
 # MobTech
 DOMAIN-SUFFIX,zztfly.com
+
+# Hoka
+DOMAIN-SUFFIX,hoka.wisheting.com
